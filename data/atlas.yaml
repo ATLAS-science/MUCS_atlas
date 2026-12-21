@@ -1,0 +1,21 @@
+# Settings of the MUCS atlas. Read by tools/build_atlas.py.
+id: mucs
+short: "MUCS"
+name: "IEEE International Workshop on Managing Ubiquitous Communications and Services"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/MUCS_atlas
+site: https://zebozebo702.github.io/MUCS_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at MUCS, the IEEE International Workshop on Managing Ubiquitous Communications and Services:
+  a workshop on running the networks and services that are everywhere around us (ubiquitous computing). It began in 2003 as a meeting of its own in Ireland (Waterford 2003, Dublin 2004, Cork 2006), met with IM in 2007, NOMS in 2008 and ICAC in 2009, and with PerCom every year from 2010 to 2016.
+  It met with bigger conferences (three times on its own), but it has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 2003-2008 (dblp does not have them), the panels, the sessions and session chairs.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

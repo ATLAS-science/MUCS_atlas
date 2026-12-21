@@ -1,0 +1,13 @@
+# MUCS 2016 (13th MUCS), held with PerCom 2016
+# source: dblp (conf/percom) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@keynote A changing landscape: Securing the Internet of Things (IoT) | Sanjay Jha {Sanjay Jha Dblpcagxhgcb}
+An intelligent SDP discovery scheme using knowledge-based adaptive probing | Heesuk Son {Heesuk Son Dblpbbjxddhb}; Dongman Lee {Dongman Lee Dblpijxib}
+Natural language search of sensor data | Keyi Zhang {Keyi Zhang Dblpbgexgfie}; Alan Marchiori {Alan Marchiori Dblphhxhfgb}
+Integrating quality of information with pragmatic assistance | James Edwards {James Edwards Dblpbcxiggfyc}; Taylor Cassidy {Taylor Cassidy Dblpeixbbadb}; Geeth de Mel {Geeth de Mel Dblpagxcbbf}; Thomas F. La Porta {Thomas F. La Porta Dblplxtomlaporta}
+Device group management in constrained networks | Maria Ines Robles {Maria Ines Robles Dblpbhixjhid}; Domenico D'Ambrosio {Domenico D'Ambrosio Dblpbhixjhfi}; Jaime Jimenez Bolonio {Jaime Jimenez Bolonio Dblpjixiddd}; Miika Komu {Miika Komu Dblpijxhiic}
+Pushing SDN to the end-host, network load balancing using OpenFlow | Anees Al-Najjar {Anees Al-Najjar Dblpbhixjieb}; Siamak Layeghy {Siamak Layeghy Dblpghxbajfh}; Marius Portmann {Marius Portmann Dblpbfxdjfc}
+Linked models@runtime to ease the administration of pervasive applications | Philippe Lalanda {Philippe Lalanda Dblpdexefab}; Stéphanie Chollet {Stéphanie Chollet Dblpabxddfi}; Catherine Hamon {Catherine Hamon Dblpchxdghc}
+A study on the optimization of the uplink period using machine learning in the future IoT network | Jae Seong Jang {Jae Seong Jang Dblpbhixjigd}; Young Lak Kim {Young Lak Kim Dblpbhixjich}; Jin Hyo Park {Jin Hyo Park Dblpbhixjihh}
+Towards programmable and scalable IoT infrastructures for smart cities | Andreea Ancuta Corici {Andreea Ancuta Corici Dblpbefxdagh}; Ronald Steinke {Ronald Steinke Dblpbeexiddi}; Thomas Magedanz {Thomas Magedanz Dblpehxcdei}; Louis Coetzee {Louis Coetzee Dblpidxeffg}; Dawid Oosthuizen {Dawid Oosthuizen Dblpbhixjiah}; Buhle Mkhize {Buhle Mkhize Dblpbhixjibb}; Marisa Catalan {Marisa Catalan Dblpgaxddbb}; Jacint Castells Fontelles {Jacint Castells Fontelles Dblpbhixjhhe}; Josep Paradells {Josep Paradells Dblppxjosepparadells}; Ranjan Shrestha {Ranjan Shrestha Dblpbhixjhgg}; Daniel Nehls {Daniel Nehls Dblpbfgxgfhc}; Björn Riemer {Björn Riemer Dblpagxfddh}

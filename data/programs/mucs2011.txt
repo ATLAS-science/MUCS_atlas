@@ -1,0 +1,13 @@
+# MUCS 2011 (8th MUCS), held with PerCom 2011
+# source: dblp (conf/percom) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+The SimCon Generator: An interactive context simulator for rapid evaluation of Smart Building Applications using Virtual Reality | Kris McGlinn {Kris McGlinn Dblpfjxdfgc}; Rob Brennan {Rob Brennan Dblpdaxgcf}; Declan O'Sullivan {Declan O'Sullivan Dblpbgxfai}; Dave Lewis {Dave Lewis Dblpiaxgfjdyb}
+Intelligent information dissemination in collaborative, context-aware environments | Korbinian Frank {Korbinian Frank Dblpghxefjh}; Matthias Röckl {Matthias Röckl Dblpdbxbddc}; Tom Pfeifer {Tom Pfeifer Dblppxtompfeifer}
+Hunting or waiting? Discovering passenger-finding strategies from a large-scale real-world taxi dataset | Bin Li {Bin Li Dblpijxghgeybf}; Daqing Zhang {Daqing Zhang Dblpidxbdfjyb}; Lin Sun {Lin Sun Dblpjfxggbjyj}; Chao Chen {Chao Chen Dblpggxdabjye}; Shijian Li {Shijian Li Dblpbbxcjai}; Guande Qi {Guande Qi Dblpfexhcde}; Qiang Yang {Qiang Yang Dblpicxgdgcyb}
+ProMWS: Proactive mobile Web service provision using context-awareness | Chii Chang {Chii Chang Dblpeexfbdi}; Sea Ling {Sea Ling Dblpaexhabg}; Shonali Krishnaswamy {Shonali Krishnaswamy Dblpkxshonalikrishnaswamy}
+@keynote What to do with 100 million GPS points | John Krumm {John Krumm Dblpdexfjdg}
+Always Best Served: On the behaviour of QoS- and QoE-based algorithms for Web service adaptation | Apostolos Papageorgiou {Apostolos Papageorgiou Dblpdjxciad}; André Miede {André Miede Dblpjcxgjhb}; Dieter Schuller {Dieter Schuller Dblpjcxhbcc}; Stefan Schulte {Stefan Schulte Dblpsxstefanschultec}; Ralf Steinmetz {Ralf Steinmetz Dblpsxralfsteinmetz}
+Declarative XML-based layout state encoding for managing screen real estate of interactive public displays | Tommi Heikkinen {Tommi Heikkinen Dblpdhxiace}; Tomas Lindén {Tomas Lindén Dblpdbxgffd}; Marko Jurmu {Marko Jurmu Dblpcixcjgc}; Hannu Kukka {Hannu Kukka Dblpjhxdifh}; Timo Ojala {Timo Ojala Dblpgcxdiec}
+Ranges of human mobility in Los Angeles and New York | Sibren Isaacman {Sibren Isaacman Dblpjaxcjef}; Richard A. Becker {Richard A. Becker Dblpbhxiji}; Ramón Cáceres {Ramón Cáceres Dblpgjxbhbe}; Stephen G. Kobourov {Stephen G. Kobourov Dblpjixcieb}; Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}; James Rowland {James Rowland Dblpbhxjfhj}; Alexander Varshavsky {Alexander Varshavsky Dblpdaxhfef}
+User-centric service selection, integration and management through daily events | Zhenzhen Zhao {Zhenzhen Zhao Dblpcdxgcbe}; Nassim Laga {Nassim Laga Dblpbixhgdh}; Noël Crespi {Noël Crespi Dblpiexedch}

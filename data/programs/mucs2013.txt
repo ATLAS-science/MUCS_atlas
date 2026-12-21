@@ -1,0 +1,13 @@
+# MUCS 2013 (10th MUCS), held with PerCom 2013
+# source: dblp (conf/percom) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@keynote Balancing behavioral privacy and information utility in pervasive sensing | Mani B. Srivastava {Mani B. Srivastava Dblpsxmanibsrivastava}
+Supporting generic context-aware applications for mobile devices | Ralph Löwe {Ralph Löwe Dblpdaxjieh}; Peter Mandl {Peter Mandl Dblphdxhayb}; Michael Weber {Michael Weber Dblpacxeceiyb}
+Dynamically updatable UPnP service for device role management | Tadanobu Tsunoda {Tadanobu Tsunoda Dblpbdcxdicc}; Akira Fujii {Akira Fujii Dblpccxdejb}; Nobutsugu Fujino {Nobutsugu Fujino Dblpfhxbaidb}
+Community context management research and challenges in pervasive and social computing | Nikos Kalatzis {Nikos Kalatzis Dblphdxfhfd}; Nicolas Liampotis {Nicolas Liampotis Dblpifxjfd}; Ioanna Roussaki {Ioanna Roussaki Dblpfjxgccd}; Pavlos Kosmides {Pavlos Kosmides Dblpgixbbcgb}; Ioannis V. Papaioannou {Ioannis V. Papaioannou Dblpgexefea}; Stavros Xynogalas {Stavros Xynogalas Dblpgfxihb}
+Designing notifications for ubiquitous monitoring systems | Stuart Moran {Stuart Moran Dblpigxhfab}; Joel E. Fischer {Joel E. Fischer Dblpcdxdfed}
+Managing large-scale mapping and localization for pedestrians using inertial sensors | Maria Garcia Puyol {Maria Garcia Puyol Dblpbbixjbcc}; Patrick Robertson {Patrick Robertson Dblpacxfjaj}; Michael Angermann {Michael Angermann Dblpegxcahf}
+Sensor-based identification of human stress levels | Korbinian Frank {Korbinian Frank Dblpghxefjh}; Patrick Robertson {Patrick Robertson Dblpacxfjaj}; Michael Gross {Michael Gross Dblpgjxgcea}; Kevin Wiesner {Kevin Wiesner Dblpfexbafi}
+Serviceware - A service based management approach for WSN cloud infrastructures | Susan Rea {Susan Rea Dblpefxecia}; Muhammad Sohaib Aslam {Muhammad Sohaib Aslam Dblpgdxicib}; Dirk Pesch {Dirk Pesch Dblpcfxbifa}
+The missing layer - Virtualizing smart spaces | Marc-Oliver Pahl {Marc-Oliver Pahl Dblpbaxhjde}; Georg Carle {Georg Carle Dblpcxgeorgcarle}

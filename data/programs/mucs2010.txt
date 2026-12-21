@@ -1,0 +1,14 @@
+# MUCS 2010 (7th MUCS), held with PerCom 2010
+# source: dblp (conf/percom) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+An architecture for using metadata to manage ubiquitous communications and services: A position paper | John Strassner {John Strassner Dblpgcxdhdc}; Sung-Su Kim {Sung-Su Kim Dblpcixfded}; Tom Pfeifer {Tom Pfeifer Dblppxtompfeifer}; Sven van der Meer {Sven van der Meer Dblpicxdced}
+Managing ontology based integration systems using dependencies | Aidan Boran {Aidan Boran Dblpfhxdgi}; Declan O'Sullivan {Declan O'Sullivan Dblpbgxfai}; Vincent Wade {Vincent Wade Dblpwxvincentpwade}
+Ontology based information distribution in the pervasive display environment | JaeJeung Kim {JaeJeung Kim Dblpbcixjeef}; Dongwon Lee {Dongwon Lee Dblpbibxcgddye}; Bang Chul Jung {Bang Chul Jung Dblpabxejaj}; Jinhyun Ahn {Jinhyun Ahn Dblpbexbggc}
+A task-oriented approach to support spontaneous interactions among users in Urban Computing environments | Angel Jiménez Molina {Angel Jiménez Molina Dblpddxgddh}; Byung-Seok Kang {Byung-Seok Kang Dblpfbxdgd}; Jun-Sung Kim {Jun-Sung Kim Dblpjixhedj}; In-Young Ko {In-Young Ko Dblpacxeaac}
+Robopedia: Leveraging Sensorpedia for web-enabled robot control | Richard E. Edwards {Richard E. Edwards Dblpijxjhjj}; Lynne E. Parker {Lynne E. Parker Dblpddxbffg}; David Resseguie {David Resseguie Dblpccxbfeh}
+Comparison of exact static and dynamic Bayesian context inference methods for activity recognition | Korbinian Frank {Korbinian Frank Dblpghxefjh}; Matthias Röckl {Matthias Röckl Dblpdbxbddc}; Maria Josefa Vera Nadales {Maria Josefa Vera Nadales Dblpjexidfj}; Patrick Robertson {Patrick Robertson Dblpacxfjaj}; Tom Pfeifer {Tom Pfeifer Dblppxtompfeifer}
+Implementing the draft W3C semantic sensor network ontology | Daniel O'Byrne {Daniel O'Byrne Dblpehxidfj}; Rob Brennan {Rob Brennan Dblpdaxgcf}; Declan O'Sullivan {Declan O'Sullivan Dblpbgxfai}
+Anomaly detection in university campus WiFi zones | Karolina Baras {Karolina Baras Dblpbixidga}; Adriano J. C. Moreira {Adriano J. C. Moreira Dblpefxfdfa}
+DogSim: A state chart simulator for Domotic Environments | Dario Bonino {Dario Bonino Dblpcgxfegc}; Fulvio Corno {Fulvio Corno Dblpfjxchhh}
+On assessing self-adaptive systems | Stefan Taranu {Stefan Taranu Dblpffxdagj}; Jens Tiemann {Jens Tiemann Dblpbgxhcbd}

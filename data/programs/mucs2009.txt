@@ -1,0 +1,14 @@
+# MUCS 2009 (6th MUCS), held with ACSOS (ICAC) 2009
+# source: the ACM record (DOI 10.1145/1555321) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@keynote Ubiquitous autonomic management | Simon Dobson {Simon Dobson Dblpdxsimonadobson}
+General method for testing context aware applications | Stefan Taranu {Stefan Taranu Dblpffxdagj}; Jens Tiemann {Jens Tiemann Dblpbgxhcbd}
+Value benefit analysis of technologies for ubiquitous computing to be implemented in the healthcare sector | Mike Krey {Mike Krey Dblpcixdgc}
+Designing ubiquitous applications: proposal of a specification environment | Isabel Cafezeiro {Isabel Cafezeiro Dblphfxgbjj}; José Viterbo {José Viterbo Dblpbfxdhe}; Alexandre Rademaker {Alexandre Rademaker Dblpfjxcehj}; Edward Hermann Haeusler {Edward Hermann Haeusler Dblpjdxgdhb}; Markus Endler {Markus Endler Dblpexmarkusendler}
+Challenges for context management systems imposed by context inference | Korbinian Frank {Korbinian Frank Dblpghxefjh}; Nikos Kalatzis {Nikos Kalatzis Dblphdxfhfd}; Ioanna Roussaki {Ioanna Roussaki Dblpfjxgccd}; Nicolas Liampotis {Nicolas Liampotis Dblpifxjfd}
+Open framework middleware: an experimental middleware design concept for wireless sensor networks | Muhammad Sohaib Aslam {Muhammad Sohaib Aslam Dblpgdxicib}; Eoin O'Regan; Susan Rea {Susan Rea Dblpefxecia}; Dirk Pesch {Dirk Pesch Dblpcfxbifa}
+A distributed model for digital personal environments management | José A. Lozano; Juan M. González; Álvaro Rodríguez; Declan O'Sullivan {Declan O'Sullivan Dblpbgxfai}; Dave Lewis {Dave Lewis Dblpiaxgfjdyb}
+Managing the Culloden battlefield invisible mobile guidance experience | Tom Pfeifer {Tom Pfeifer Dblppxtompfeifer}; Paul Savage {Paul Savage Dblpdexgiaa}; Bronwen Robinson
+Pervasive knowledge-based networking for maintenance inspection in smart buildings | Paul Mara; Rob Brennan {Rob Brennan Dblpdaxgcf}; Declan O'Sullivan {Declan O'Sullivan Dblpbgxfai}; Marcus Keane {Marcus Keane Dblpcfjxfgbj}; Kris McGlinn {Kris McGlinn Dblpfjxdfgc}; James O'Donnell {James O'Donnell Dblpacxjegg}
+Knowledge management for context-aware, policy-based ubiquitous computing systems | John Strassner {John Strassner Dblpgcxdhdc}; Declan O'Sullivan {Declan O'Sullivan Dblpbgxfai}
