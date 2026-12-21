@@ -1,0 +1,15 @@
+# One row per edition of MUCS. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2003	1		December 11, 2003	Waterford, Ireland	
+2	2004	2		December 13-14, 2004	Dublin, Ireland	
+3	2006	3		May 4-5, 2006	Cork, Ireland (in cooperation with Pervasive 2006)	
+4	2007	4	im	May 25, 2007	Munich, Germany	
+5	2008	5	noms	April 11, 2008	Salvador, Brazil	
+6	2009	6	icac	June 15, 2009	Barcelona, Spain	https://doi.org/10.1145/1555321
+7	2010	7	percom	March 29, 2010	Mannheim, Germany	https://ieeexplore.ieee.org/xpl/conhome/5462925/proceeding
+8	2011	8	percom	March 21, 2011	Seattle, WA, USA	https://ieeexplore.ieee.org/xpl/conhome/5762524/proceeding
+9	2012	9	percom	March 19, 2012	Lugano, Switzerland	https://ieeexplore.ieee.org/xpl/conhome/6192378/proceeding
+10	2013	10	percom	March 18-22, 2013	San Diego, CA, USA	https://ieeexplore.ieee.org/xpl/conhome/6523359/proceeding
+11	2014	11	percom	March 28, 2014	Budapest, Hungary	https://ieeexplore.ieee.org/xpl/conhome/6805350/proceeding
+12	2015	12	percom	March 23, 2015	St. Louis, MO, USA	https://ieeexplore.ieee.org/xpl/conhome/7122693/proceeding
+13	2016	13	percom	March 18, 2016	Sydney, Australia	https://ieeexplore.ieee.org/xpl/conhome/7452853/proceeding

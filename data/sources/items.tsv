@@ -1,0 +1,77 @@
+# One row per programme item of MUCS. Read by tools/import_items.py. edition: the year.
+edition	kind	title	people	source
+2009	keynote	Ubiquitous autonomic management	Simon Dobson#d/SimonADobson	https://doi.org/10.1145/1555321.1555323
+2009	paper	General method for testing context aware applications	Stefan Taranu#55/3069;Jens Tiemann#16/7213	https://doi.org/10.1145/1555321.1555325
+2009	paper	Value benefit analysis of technologies for ubiquitous computing to be implemented in the healthcare sector	Mike Krey#28/362	https://doi.org/10.1145/1555321.1555326
+2009	paper	Designing ubiquitous applications: proposal of a specification environment	Isabel Cafezeiro#75/6199;José Viterbo#15/374;Alexandre Rademaker#59/2479;Edward Hermann Haeusler#93/6371;Markus Endler#e/MarkusEndler	https://doi.org/10.1145/1555321.1555327
+2009	paper	Challenges for context management systems imposed by context inference	Korbinian Frank#67/4597;Nikos Kalatzis#73/5753;Ioanna Roussaki#59/6223;Nicolas Liampotis#85/953	https://doi.org/10.1145/1555321.1555329
+2009	paper	Open framework middleware: an experimental middleware design concept for wireless sensor networks	Muhammad Sohaib Aslam#63/8281;Eoin O'Regan#;Susan Rea#45/4280;Dirk Pesch#25/1850	https://doi.org/10.1145/1555321.1555330
+2009	paper	A distributed model for digital personal environments management	José A. Lozano#;Juan M. González#;Álvaro Rodríguez#;Declan O'Sullivan#16/508;Dave Lewis#80/6593-1	https://doi.org/10.1145/1555321.1555331
+2009	paper	Managing the Culloden battlefield invisible mobile guidance experience	Tom Pfeifer#p/TomPfeifer;Paul Savage#34/6800;Bronwen Robinson#	https://doi.org/10.1145/1555321.1555333
+2009	paper	Pervasive knowledge-based networking for maintenance inspection in smart buildings	Paul Mara#;Rob Brennan#30/625;Declan O'Sullivan#16/508;Marcus Keane#259/5619;Kris McGlinn#59/3562;James O'Donnell#02/9466	https://doi.org/10.1145/1555321.1555334
+2009	paper	Knowledge management for context-aware, policy-based ubiquitous computing systems	John Strassner#62/3732;Declan O'Sullivan#16/508	https://doi.org/10.1145/1555321.1555335
+2010	paper	An architecture for using metadata to manage ubiquitous communications and services: A position paper	John Strassner#62/3732;Sung-Su Kim#28/5343;Tom Pfeifer#p/TomPfeifer;Sven van der Meer#82/3243	dblp:conf/percom/StrassnerKPM10
+2010	paper	Managing ontology based integration systems using dependencies	Aidan Boran#57/368;Declan O'Sullivan#16/508;Vincent Wade#w/VincentPWade	dblp:conf/percom/BoranOW10
+2010	paper	Ontology based information distribution in the pervasive display environment	JaeJeung Kim#128/9445;Dongwon Lee#181/2633-4;Bang Chul Jung#01/4909;Jinhyun Ahn#14/1662	dblp:conf/percom/KimLJA10
+2010	paper	A task-oriented approach to support spontaneous interactions among users in Urban Computing environments	Angel Jiménez Molina#33/6337;Byung-Seok Kang#51/363;Jun-Sung Kim#98/7439;In-Young Ko#02/4002	dblp:conf/percom/MolinaKKK10
+2010	paper	Robopedia: Leveraging Sensorpedia for web-enabled robot control	Richard E. Edwards#89/9799;Lynne E. Parker#33/1556;David Resseguie#22/1547	dblp:conf/percom/EdwardsPR10
+2010	paper	Comparison of exact static and dynamic Bayesian context inference methods for activity recognition	Korbinian Frank#67/4597;Matthias Röckl#31/1332;Maria Josefa Vera Nadales#94/8359;Patrick Robertson#02/5909;Tom Pfeifer#p/TomPfeifer	dblp:conf/percom/FrankRNRP10
+2010	paper	Implementing the draft W3C semantic sensor network ontology	Daniel O'Byrne#47/8359;Rob Brennan#30/625;Declan O'Sullivan#16/508	dblp:conf/percom/OByrneBO10
+2010	paper	Anomaly detection in university campus WiFi zones	Karolina Baras#18/8360;Adriano J. C. Moreira#45/5350	dblp:conf/percom/BarasM10
+2010	paper	DogSim: A state chart simulator for Domotic Environments	Dario Bonino#26/5462;Fulvio Corno#59/2777	dblp:conf/percom/BoninoC10
+2010	paper	On assessing self-adaptive systems	Stefan Taranu#55/3069;Jens Tiemann#16/7213	dblp:conf/percom/TaranuT10
+2011	paper	The SimCon Generator: An interactive context simulator for rapid evaluation of Smart Building Applications using Virtual Reality	Kris McGlinn#59/3562;Rob Brennan#30/625;Declan O'Sullivan#16/508;Dave Lewis#80/6593-1	dblp:conf/percom/McGlinnBOL11
+2011	paper	Intelligent information dissemination in collaborative, context-aware environments	Korbinian Frank#67/4597;Matthias Röckl#31/1332;Tom Pfeifer#p/TomPfeifer	dblp:conf/percom/FrankRP11
+2011	paper	Hunting or waiting? Discovering passenger-finding strategies from a large-scale real-world taxi dataset	Bin Li#89/6764-15;Daqing Zhang#83/1359-1;Lin Sun#95/6619-9;Chao Chen#66/3019-4;Shijian Li#11/2908;Guande Qi#54/7234;Qiang Yang#82/6362-1	dblp:conf/percom/LiZSCLQY11
+2011	paper	ProMWS: Proactive mobile Web service provision using context-awareness	Chii Chang#44/5138;Sea Ling#04/7016;Shonali Krishnaswamy#k/ShonaliKrishnaswamy	dblp:conf/percom/ChangLK11
+2011	keynote	What to do with 100 million GPS points	John Krumm#34/5936	dblp:conf/percom/Krumm11
+2011	paper	Always Best Served: On the behaviour of QoS- and QoE-based algorithms for Web service adaptation	Apostolos Papageorgiou#39/2803;André Miede#92/6971;Dieter Schuller#92/7122;Stefan Schulte#s/StefanSchulte2;Ralf Steinmetz#s/RalfSteinmetz	dblp:conf/percom/PapageorgiouMSSS11
+2011	paper	Declarative XML-based layout state encoding for managing screen real estate of interactive public displays	Tommi Heikkinen#37/8024;Tomas Lindén#31/6553;Marko Jurmu#28/2962;Hannu Kukka#97/3857;Timo Ojala#62/3842	dblp:conf/percom/HeikkinenLJKO11
+2011	paper	Ranges of human mobility in Los Angeles and New York	Sibren Isaacman#90/2945;Richard A. Becker#17/898;Ramón Cáceres#69/1714;Stephen G. Kobourov#98/2841;Margaret Martonosi#m/MargaretMartonosi;James Rowland#17/9579;Alexander Varshavsky#30/7545	dblp:conf/percom/IsaacmanBCKMRV11
+2011	paper	User-centric service selection, integration and management through daily events	Zhenzhen Zhao#23/6214;Nassim Laga#18/7637;Noël Crespi#84/4327	dblp:conf/percom/ZhaoLC11
+2012	paper	Capturing and sharing human digital memories with the aid of ubiquitous Peer-to-Peer mobile services	Chelsea Dobbins#95/11298;Madjid Merabti#29/3848;Paul Fergus#12/1040;David Llewellyn-Jones#26/329	dblp:conf/percom/DobbinsMFL12
+2012	paper	Privacy policies change management for smartphones	Debmalya Biswas#93/1543	dblp:conf/percom/Biswas12
+2012	paper	Context Directory: A context-aware service for mobile context-aware computing applications by the example of Google Android	Ralph Löwe#30/9847;Peter Mandl#73/70-1;Michael Weber#02/4248-1	dblp:conf/percom/LoweMW12
+2012	paper	Towards a framework to support novice users in understanding and monitoring of Home Area Networks	Yuqian Song#78/9795;Rob Brennan#30/625;David Lewis#80/6593-1;Owen Conlan#70/1905	dblp:conf/percom/SongBLC12
+2012	paper	Is there meta-level in smart spaces?	Ekaterina Gilman#92/7739;Jukka Riekki#49/3557	dblp:conf/percom/GilmanR12
+2012	paper	Data management in home scenarios using an autonomic ontology-based approach	Nelia Lasierra#77/11346;Álvaro Alesanco#21/188;José García#;Declan O'Sullivan#16/508	dblp:conf/percom/LasierraAGO12
+2012	paper	A context-aware publish-subscribe middleware for distributed smart environments	Sebastian Bader#00/3150-1;Martin Nyolt#90/11346	dblp:conf/percom/BaderN12
+2012	keynote	Pervasive computing vs. cyber-physical systems: A perspective from smart environments	Sajal K. Das#d/SajalKDas	dblp:conf/percom/Das12
+2012	paper	i∗Chameleon: A unified web service framework for integrating multimodal interaction devices	Kenneth W. K. Lo#21/8742;Wai Wa Tang#83/9598;Hong Va Leong#l/HongVaLeong;Alvin T. S. Chan#42/10459;Stephen Chi-fai Chan#05/3547;Grace Ngai#00/1883	dblp:conf/percom/LoTLCCN12
+2012	paper	A framework for measuring security of services in ubiquitous computing environments	Michael Kennedy#59/6340-2;David Llewellyn-Jones#26/329;Qi Shi#05/4613-1;Madjid Merabti#29/3848	dblp:conf/percom/KennedyLSM12
+2012	paper	Pervasive CSCW for smart spaces communities	Christopher Lima#36/2396;Diogo Gomes#30/262;Rui L. Aguiar#53/223	dblp:conf/percom/LimaGA12
+2012	paper	Towards secure and at-runtime tailorable customer-driven public cloud deployment	Fatih Karatas#70/10817;Mohamed Bourimi#74/6172;Thomas Barth#48/375;Dogan Kesdogan#21/1324;Rafael Giménez#90/9824;Widura Schwittek#26/7639;Marc Planagumà#51/8779	dblp:conf/percom/KaratasBBKGSP12
+2013	keynote	Balancing behavioral privacy and information utility in pervasive sensing	Mani B. Srivastava#s/ManiBSrivastava	dblp:conf/percom/Srivastava13
+2013	paper	Supporting generic context-aware applications for mobile devices	Ralph Löwe#30/9847;Peter Mandl#73/70-1;Michael Weber#02/4248-1	dblp:conf/percom/LoweMW13
+2013	paper	Dynamically updatable UPnP service for device role management	Tadanobu Tsunoda#132/3822;Akira Fujii#22/3491;Nobutsugu Fujino#57/10831	dblp:conf/percom/TsunodaFF13
+2013	paper	Community context management research and challenges in pervasive and social computing	Nikos Kalatzis#73/5753;Nicolas Liampotis#85/953;Ioanna Roussaki#59/6223;Pavlos Kosmides#68/11261;Ioannis V. Papaioannou#64/4540;Stavros Xynogalas#65/871	dblp:conf/percom/KalatzisLRKPX13
+2013	paper	Designing notifications for ubiquitous monitoring systems	Stuart Moran#86/7501;Joel E. Fischer#23/3543	dblp:conf/percom/MoranF13
+2013	paper	Managing large-scale mapping and localization for pedestrians using inertial sensors	Maria Garcia Puyol#118/9122;Patrick Robertson#02/5909;Michael Angermann#46/2075	dblp:conf/percom/PuyolRA13
+2013	paper	Sensor-based identification of human stress levels	Korbinian Frank#67/4597;Patrick Robertson#02/5909;Michael Gross#69/6240;Kevin Wiesner#54/1058	dblp:conf/percom/FrankRGW13
+2013	paper	Serviceware - A service based management approach for WSN cloud infrastructures	Susan Rea#45/4280;Muhammad Sohaib Aslam#63/8281;Dirk Pesch#25/1850	dblp:conf/percom/ReaAP13
+2013	paper	The missing layer - Virtualizing smart spaces	Marc-Oliver Pahl#10/7934;Georg Carle#c/GeorgCarle	dblp:conf/percom/PahlC13
+2014	paper	Semantics-empowered middleware implementation for home ecosystem gateway	Jasvinder Pal Singh#132/4256;Navid Hassanzadeh#116/5997;Susan Rea#45/4280;Dirk Pesch#25/1850	dblp:conf/percom/SinghHRP14
+2014	paper	Sensor knowledge representation with spatiotemporal annotation: An energy sensor ontology use case	Sounak Dey#70/10257;Ranjan Dasgupta#80/8811	dblp:conf/percom/DeyD14
+2014	paper	A semantic workflow engine powered by grid reasoning	Sam Coppens#41/10010;Ruben Verborgh#14/9377;Erik Mannens#29/5203;Rik Van de Walle#86/4708	dblp:conf/percom/CoppensVMW14
+2014	paper	Multi-user context inference based on neural networks	Ioannis V. Papaioannou#64/4540;Nikos Kalatzis#73/5753;Ioanna Roussaki#59/6223;Nicolas Liampotis#85/953;Pavlos Kosmides#68/11261;Miltiades E. Anagnostou#00/4290	dblp:conf/percom/PapaioannouKRLKA14
+2014	paper	Context-aware heterogeneous network performance analysis: Test-bed development	Zhenhui Yuan#02/7455;John Keeney#06/5075;Sven van der Meer#82/3243;Gabriel Hogan#133/3814;Gabriel-Miro Muntean#81/2584	dblp:conf/percom/YuanKMHM14
+2014	paper	Trustworthy service discovery for mobile social network in proximity	Chii Chang#44/5138;Sea Ling#04/7016;Satish Narayana Srirama#09/1571	dblp:conf/percom/ChangLS14
+2014	paper	Personalizing system behaviour in a pervasive social networking system	Elizabeth Papadopoulou#86/3486;Nick K. Taylor#32/5302;M. R. Williams#96/2521;Sarah Gallacher#96/11294	dblp:conf/percom/PapadopoulouTWG14
+2015	paper	RTOB: A TDMA-based MAC protocol to achieve high reliability of one-hop broadcast in VANET	Fei Han#93/1754;Daisuke Miyamoto#24/2856;Yasushi Wakahara#04/4997	dblp:conf/percom/HanMW15
+2015	paper	Modified TDMA-based MAC protocol for vehicular ad hoc networks	Tomotaka Kawakami#164/6558;Koji Kamakura#73/3040	dblp:conf/percom/KawakamiK15
+2015	paper	Improving wireless LAN throughput by using concurrent transmissions from multiple access points based on location of mobile hosts	Tatsuya Ito#28/2235;Kodai Murakami#156/3394;Susumu Ishihara#06/2673	dblp:conf/percom/ItoMI15
+2015	paper	Dynamic resource provisioning through Fog micro datacenter	Mohammad Aazam#93/9156;Eui-Nam Huh#05/1693	dblp:conf/percom/AazamH15
+2015	paper	A vehicle clustering algorithm for information propagation by inter-vehicle communications	Naohiro Washio#164/6605;Satoshi Matsuura#50/3400;Masatoshi Kakiuchi#12/3799;Atsuo Inomata#13/5266;Kazutoshi Fujikawa#90/1251	dblp:conf/percom/WashioMKIF15
+2015	paper	Heterogeneous access network(s) selection in multi-interface radio devices	Deepak K. Tosh#118/7021;Shamik Sengupta#62/3898	dblp:conf/percom/ToshS15
+2015	paper	The Mobile Hub concept: Enabling applications for the Internet of Mobile Things	Luis E. Talavera#164/6621;Markus Endler#e/MarkusEndler;Igor Vasconcelos#157/3021;Rafael Vasconcelos#118/0772;Márcio Cunha#06/3010;Francisco José da Silva e Silva#11/5493	dblp:conf/percom/TalaveraEVVCS15
+2015	paper	Temporal reasoning on Twitter streams using semantic web technologies	Meng Cui#35/4727;Wei Tai#81/6304;Declan O'Sullivan#16/508	dblp:conf/percom/CuiTO15
+2015	paper	Tool chain for application development with name-centric services	Torsten Teubler#09/8850;Horst Hellbrück#09/3611	dblp:conf/percom/TeublerH15
+2016	keynote	A changing landscape: Securing the Internet of Things (IoT)	Sanjay Jha#206/7621	dblp:conf/percom/Jha16
+2016	paper	An intelligent SDP discovery scheme using knowledge-based adaptive probing	Heesuk Son#119/3371;Dongman Lee#89/81	dblp:conf/percom/SonL16
+2016	paper	Natural language search of sensor data	Keyi Zhang#164/6584;Alan Marchiori#77/7561	dblp:conf/percom/ZhangM16
+2016	paper	Integrating quality of information with pragmatic assistance	James Edwards#12/8665-2;Taylor Cassidy#48/11031;Geeth de Mel#06/2115;Thomas F. La Porta#l/TomLaPorta	dblp:conf/percom/0002CMP16
+2016	paper	Device group management in constrained networks	Maria Ines Robles#178/9783;Domenico D'Ambrosio#178/9758;Jaime Jimenez Bolonio#98/8333;Miika Komu#89/7882	dblp:conf/percom/RoblesDBK16
+2016	paper	Pushing SDN to the end-host, network load balancing using OpenFlow	Anees Al-Najjar#178/9841;Siamak Layeghy#67/10957;Marius Portmann#15/3952	dblp:conf/percom/Al-NajjarLP16
+2016	paper	Linked models@runtime to ease the administration of pervasive applications	Philippe Lalanda#34/4501;Stéphanie Chollet#01/3358;Catherine Hamon#27/3672	dblp:conf/percom/LalandaCH16
+2016	paper	A study on the optimization of the uplink period using machine learning in the future IoT network	Jae Seong Jang#178/9863;Young Lak Kim#178/9827;Jin Hyo Park#178/9877	dblp:conf/percom/JangKP16
+2016	paper	Towards programmable and scalable IoT infrastructures for smart cities	Andreea Ancuta Corici#145/3067;Ronald Steinke#144/8338;Thomas Magedanz#47/2348;Louis Coetzee#83/4556;Dawid Oosthuizen#178/9807;Buhle Mkhize#178/9811;Marisa Catalan#60/3311;Jacint Castells Fontelles#178/9774;Josep Paradells#p/JosepParadells;Ranjan Shrestha#178/9766;Daniel Nehls#156/6572;Björn Riemer#06/5337	dblp:conf/percom/CoriciSMCOMCFPS16

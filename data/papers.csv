@@ -1,0 +1,76 @@
+edition,year,kind,title,people,session,programme
+6,2009,keynote,Ubiquitous autonomic management,Simon Dobson,,mucs2009.txt
+6,2009,paper,General method for testing context aware applications,Stefan Taranu; Jens Tiemann,,mucs2009.txt
+6,2009,paper,Value benefit analysis of technologies for ubiquitous computing to be implemented in the healthcare sector,Mike Krey,,mucs2009.txt
+6,2009,paper,Designing ubiquitous applications: proposal of a specification environment,Isabel Cafezeiro; José Viterbo; Alexandre Rademaker; Edward Hermann Haeusler; Markus Endler,,mucs2009.txt
+6,2009,paper,Challenges for context management systems imposed by context inference,Korbinian Frank; Nikos Kalatzis; Ioanna Roussaki; Nicolas Liampotis,,mucs2009.txt
+6,2009,paper,Open framework middleware: an experimental middleware design concept for wireless sensor networks,Muhammad Sohaib Aslam; Eoin O'Regan; Susan Rea; Dirk Pesch,,mucs2009.txt
+6,2009,paper,A distributed model for digital personal environments management,José A. Lozano; Juan M. González; Álvaro Rodríguez; Declan O'Sullivan; Dave Lewis,,mucs2009.txt
+6,2009,paper,Managing the Culloden battlefield invisible mobile guidance experience,Tom Pfeifer; Paul Savage; Bronwen Robinson,,mucs2009.txt
+6,2009,paper,Pervasive knowledge-based networking for maintenance inspection in smart buildings,Paul Mara; Rob Brennan; Declan O'Sullivan; Marcus Keane; Kris McGlinn; James O'Donnell,,mucs2009.txt
+6,2009,paper,"Knowledge management for context-aware, policy-based ubiquitous computing systems",John Strassner; Declan O'Sullivan,,mucs2009.txt
+7,2010,paper,An architecture for using metadata to manage ubiquitous communications and services: A position paper,John Strassner; Sung-Su Kim; Tom Pfeifer; Sven van der Meer,,mucs2010.txt
+7,2010,paper,Managing ontology based integration systems using dependencies,Aidan Boran; Declan O'Sullivan; Vincent Wade,,mucs2010.txt
+7,2010,paper,Ontology based information distribution in the pervasive display environment,JaeJeung Kim; Dongwon Lee; Bang Chul Jung; Jinhyun Ahn,,mucs2010.txt
+7,2010,paper,A task-oriented approach to support spontaneous interactions among users in Urban Computing environments,Angel Jiménez Molina; Byung-Seok Kang; Jun-Sung Kim; In-Young Ko,,mucs2010.txt
+7,2010,paper,Robopedia: Leveraging Sensorpedia for web-enabled robot control,Richard E. Edwards; Lynne E. Parker; David Resseguie,,mucs2010.txt
+7,2010,paper,Comparison of exact static and dynamic Bayesian context inference methods for activity recognition,Korbinian Frank; Matthias Röckl; Maria Josefa Vera Nadales; Patrick Robertson; Tom Pfeifer,,mucs2010.txt
+7,2010,paper,Implementing the draft W3C semantic sensor network ontology,Daniel O'Byrne; Rob Brennan; Declan O'Sullivan,,mucs2010.txt
+7,2010,paper,Anomaly detection in university campus WiFi zones,Karolina Baras; Adriano J. C. Moreira,,mucs2010.txt
+7,2010,paper,DogSim: A state chart simulator for Domotic Environments,Dario Bonino; Fulvio Corno,,mucs2010.txt
+7,2010,paper,On assessing self-adaptive systems,Stefan Taranu; Jens Tiemann,,mucs2010.txt
+8,2011,paper,The SimCon Generator: An interactive context simulator for rapid evaluation of Smart Building Applications using Virtual Reality,Kris McGlinn; Rob Brennan; Declan O'Sullivan; Dave Lewis,,mucs2011.txt
+8,2011,paper,"Intelligent information dissemination in collaborative, context-aware environments",Korbinian Frank; Matthias Röckl; Tom Pfeifer,,mucs2011.txt
+8,2011,paper,Hunting or waiting? Discovering passenger-finding strategies from a large-scale real-world taxi dataset,Bin Li; Daqing Zhang; Lin Sun; Chao Chen; Shijian Li; Guande Qi; Qiang Yang,,mucs2011.txt
+8,2011,paper,ProMWS: Proactive mobile Web service provision using context-awareness,Chii Chang; Sea Ling; Shonali Krishnaswamy,,mucs2011.txt
+8,2011,keynote,What to do with 100 million GPS points,John Krumm,,mucs2011.txt
+8,2011,paper,Always Best Served: On the behaviour of QoS- and QoE-based algorithms for Web service adaptation,Apostolos Papageorgiou; André Miede; Dieter Schuller; Stefan Schulte; Ralf Steinmetz,,mucs2011.txt
+8,2011,paper,Declarative XML-based layout state encoding for managing screen real estate of interactive public displays,Tommi Heikkinen; Tomas Lindén; Marko Jurmu; Hannu Kukka; Timo Ojala,,mucs2011.txt
+8,2011,paper,Ranges of human mobility in Los Angeles and New York,Sibren Isaacman; Richard A. Becker; Ramón Cáceres; Stephen G. Kobourov; Margaret Martonosi; James Rowland; Alexander Varshavsky,,mucs2011.txt
+8,2011,paper,"User-centric service selection, integration and management through daily events",Zhenzhen Zhao; Nassim Laga; Noël Crespi,,mucs2011.txt
+9,2012,paper,Capturing and sharing human digital memories with the aid of ubiquitous Peer-to-Peer mobile services,Chelsea Dobbins; Madjid Merabti; Paul Fergus; David Llewellyn-Jones,,mucs2012.txt
+9,2012,paper,Privacy policies change management for smartphones,Debmalya Biswas,,mucs2012.txt
+9,2012,paper,Context Directory: A context-aware service for mobile context-aware computing applications by the example of Google Android,Ralph Löwe; Peter Mandl; Michael Weber,,mucs2012.txt
+9,2012,paper,Towards a framework to support novice users in understanding and monitoring of Home Area Networks,Yuqian Song; Rob Brennan; Dave Lewis; Owen Conlan,,mucs2012.txt
+9,2012,paper,Is there meta-level in smart spaces?,Ekaterina Gilman; Jukka Riekki,,mucs2012.txt
+9,2012,paper,Data management in home scenarios using an autonomic ontology-based approach,Nelia Lasierra; Álvaro Alesanco; José García; Declan O'Sullivan,,mucs2012.txt
+9,2012,paper,A context-aware publish-subscribe middleware for distributed smart environments,Sebastian Bader; Martin Nyolt,,mucs2012.txt
+9,2012,keynote,Pervasive computing vs. cyber-physical systems: A perspective from smart environments,Sajal K. Das,,mucs2012.txt
+9,2012,paper,i∗Chameleon: A unified web service framework for integrating multimodal interaction devices,Kenneth W. K. Lo; Wai Wa Tang; Hong Va Leong; Alvin T. S. Chan; Stephen Chi-fai Chan; Grace Ngai,,mucs2012.txt
+9,2012,paper,A framework for measuring security of services in ubiquitous computing environments,Michael Kennedy; David Llewellyn-Jones; Qi Shi; Madjid Merabti,,mucs2012.txt
+9,2012,paper,Pervasive CSCW for smart spaces communities,Christopher Lima; Diogo Gomes; Rui L. Aguiar,,mucs2012.txt
+9,2012,paper,Towards secure and at-runtime tailorable customer-driven public cloud deployment,Fatih Karatas; Mohamed Bourimi; Thomas Barth; Dogan Kesdogan; Rafael Giménez; Widura Schwittek; Marc Planagumà,,mucs2012.txt
+10,2013,keynote,Balancing behavioral privacy and information utility in pervasive sensing,Mani B. Srivastava,,mucs2013.txt
+10,2013,paper,Supporting generic context-aware applications for mobile devices,Ralph Löwe; Peter Mandl; Michael Weber,,mucs2013.txt
+10,2013,paper,Dynamically updatable UPnP service for device role management,Tadanobu Tsunoda; Akira Fujii; Nobutsugu Fujino,,mucs2013.txt
+10,2013,paper,Community context management research and challenges in pervasive and social computing,Nikos Kalatzis; Nicolas Liampotis; Ioanna Roussaki; Pavlos Kosmides; Ioannis V. Papaioannou; Stavros Xynogalas,,mucs2013.txt
+10,2013,paper,Designing notifications for ubiquitous monitoring systems,Stuart Moran; Joel E. Fischer,,mucs2013.txt
+10,2013,paper,Managing large-scale mapping and localization for pedestrians using inertial sensors,Maria Garcia Puyol; Patrick Robertson; Michael Angermann,,mucs2013.txt
+10,2013,paper,Sensor-based identification of human stress levels,Korbinian Frank; Patrick Robertson; Michael Gross; Kevin Wiesner,,mucs2013.txt
+10,2013,paper,Serviceware - A service based management approach for WSN cloud infrastructures,Susan Rea; Muhammad Sohaib Aslam; Dirk Pesch,,mucs2013.txt
+10,2013,paper,The missing layer - Virtualizing smart spaces,Marc-Oliver Pahl; Georg Carle,,mucs2013.txt
+11,2014,paper,Semantics-empowered middleware implementation for home ecosystem gateway,Jasvinder Pal Singh; Navid Hassanzadeh; Susan Rea; Dirk Pesch,,mucs2014.txt
+11,2014,paper,Sensor knowledge representation with spatiotemporal annotation: An energy sensor ontology use case,Sounak Dey; Ranjan Dasgupta,,mucs2014.txt
+11,2014,paper,A semantic workflow engine powered by grid reasoning,Sam Coppens; Ruben Verborgh; Erik Mannens; Rik Van de Walle,,mucs2014.txt
+11,2014,paper,Multi-user context inference based on neural networks,Ioannis V. Papaioannou; Nikos Kalatzis; Ioanna Roussaki; Nicolas Liampotis; Pavlos Kosmides; Miltiades E. Anagnostou,,mucs2014.txt
+11,2014,paper,Context-aware heterogeneous network performance analysis: Test-bed development,Zhenhui Yuan; John Keeney; Sven van der Meer; Gabriel Hogan; Gabriel-Miro Muntean,,mucs2014.txt
+11,2014,paper,Trustworthy service discovery for mobile social network in proximity,Chii Chang; Sea Ling; Satish Narayana Srirama,,mucs2014.txt
+11,2014,paper,Personalizing system behaviour in a pervasive social networking system,Elizabeth Papadopoulou; Nick K. Taylor; M. R. Williams; Sarah Gallacher,,mucs2014.txt
+12,2015,paper,RTOB: A TDMA-based MAC protocol to achieve high reliability of one-hop broadcast in VANET,Fei Han; Daisuke Miyamoto; Yasushi Wakahara,,mucs2015.txt
+12,2015,paper,Modified TDMA-based MAC protocol for vehicular ad hoc networks,Tomotaka Kawakami; Koji Kamakura,,mucs2015.txt
+12,2015,paper,Improving wireless LAN throughput by using concurrent transmissions from multiple access points based on location of mobile hosts,Tatsuya Ito; Kodai Murakami; Susumu Ishihara,,mucs2015.txt
+12,2015,paper,Dynamic resource provisioning through Fog micro datacenter,Mohammad Aazam; Eui-Nam Huh,,mucs2015.txt
+12,2015,paper,A vehicle clustering algorithm for information propagation by inter-vehicle communications,Naohiro Washio; Satoshi Matsuura; Masatoshi Kakiuchi; Atsuo Inomata; Kazutoshi Fujikawa,,mucs2015.txt
+12,2015,paper,Heterogeneous access network(s) selection in multi-interface radio devices,Deepak K. Tosh; Shamik Sengupta,,mucs2015.txt
+12,2015,paper,The Mobile Hub concept: Enabling applications for the Internet of Mobile Things,Luis E. Talavera; Markus Endler; Igor Vasconcelos; Rafael Vasconcelos; Márcio Cunha; Francisco José da Silva e Silva,,mucs2015.txt
+12,2015,paper,Temporal reasoning on Twitter streams using semantic web technologies,Meng Cui; Wei Tai; Declan O'Sullivan,,mucs2015.txt
+12,2015,paper,Tool chain for application development with name-centric services,Torsten Teubler; Horst Hellbrück,,mucs2015.txt
+13,2016,keynote,A changing landscape: Securing the Internet of Things (IoT),Sanjay Jha,,mucs2016.txt
+13,2016,paper,An intelligent SDP discovery scheme using knowledge-based adaptive probing,Heesuk Son; Dongman Lee,,mucs2016.txt
+13,2016,paper,Natural language search of sensor data,Keyi Zhang; Alan Marchiori,,mucs2016.txt
+13,2016,paper,Integrating quality of information with pragmatic assistance,James Edwards; Taylor Cassidy; Geeth de Mel; Thomas F. La Porta,,mucs2016.txt
+13,2016,paper,Device group management in constrained networks,Maria Ines Robles; Domenico D'Ambrosio; Jaime Jimenez Bolonio; Miika Komu,,mucs2016.txt
+13,2016,paper,"Pushing SDN to the end-host, network load balancing using OpenFlow",Anees Al-Najjar; Siamak Layeghy; Marius Portmann,,mucs2016.txt
+13,2016,paper,Linked models@runtime to ease the administration of pervasive applications,Philippe Lalanda; Stéphanie Chollet; Catherine Hamon,,mucs2016.txt
+13,2016,paper,A study on the optimization of the uplink period using machine learning in the future IoT network,Jae Seong Jang; Young Lak Kim; Jin Hyo Park,,mucs2016.txt
+13,2016,paper,Towards programmable and scalable IoT infrastructures for smart cities,Andreea Ancuta Corici; Ronald Steinke; Thomas Magedanz; Louis Coetzee; Dawid Oosthuizen; Buhle Mkhize; Marisa Catalan; Jacint Castells Fontelles; Josep Paradells; Ranjan Shrestha; Daniel Nehls; Björn Riemer,,mucs2016.txt

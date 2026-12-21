@@ -1,0 +1,16 @@
+# MUCS 2012 (9th MUCS), held with PerCom 2012
+# source: dblp (conf/percom) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Capturing and sharing human digital memories with the aid of ubiquitous Peer-to-Peer mobile services | Chelsea Dobbins {Chelsea Dobbins Dblpjfxbbcji}; Madjid Merabti {Madjid Merabti Dblpcjxdiei}; Paul Fergus {Paul Fergus Dblpbcxbaea}; David Llewellyn-Jones {David Llewellyn-Jones Dblpcgxdcj}
+Privacy policies change management for smartphones | Debmalya Biswas {Debmalya Biswas Dblpjdxbfed}
+Context Directory: A context-aware service for mobile context-aware computing applications by the example of Google Android | Ralph Löwe {Ralph Löwe Dblpdaxjieh}; Peter Mandl {Peter Mandl Dblphdxhayb}; Michael Weber {Michael Weber Dblpacxeceiyb}
+Towards a framework to support novice users in understanding and monitoring of Home Area Networks | Yuqian Song {Yuqian Song Dblphixjhjf}; Rob Brennan {Rob Brennan Dblpdaxgcf}; David Lewis {Dave Lewis Dblpiaxgfjdyb}; Owen Conlan {Owen Conlan Dblphaxbjaf}
+Is there meta-level in smart spaces? | Ekaterina Gilman {Ekaterina Gilman Dblpjcxhhdj}; Jukka Riekki {Jukka Riekki Dblpejxdffh}
+Data management in home scenarios using an autonomic ontology-based approach | Nelia Lasierra {Nelia Lasierra Dblphhxbbdeg}; Álvaro Alesanco {Álvaro Alesanco Dblpcbxbii}; José García; Declan O'Sullivan {Declan O'Sullivan Dblpbgxfai}
+A context-aware publish-subscribe middleware for distributed smart environments | Sebastian Bader {Sebastian Bader Dblpaaxdbfayb}; Martin Nyolt {Martin Nyolt Dblpjaxbbdeg}
+@keynote Pervasive computing vs. cyber-physical systems: A perspective from smart environments | Sajal K. Das {Sajal K. Das Dblpdxsajalkdas}
+i∗Chameleon: A unified web service framework for integrating multimodal interaction devices | Kenneth W. K. Lo {Kenneth W. K. Lo Dblpcbxihec}; Wai Wa Tang {Wai Wa Tang Dblpidxjfji}; Hong Va Leong {Hong Va Leong Dblplxhongvaleong}; Alvin T. S. Chan {Alvin T. S. Chan Dblpecxbaefj}; Stephen Chi-fai Chan {Stephen Chi-fai Chan Dblpafxdfeh}; Grace Ngai {Grace Ngai Dblpaaxbiid}
+A framework for measuring security of services in ubiquitous computing environments | Michael Kennedy {Michael Kennedy Dblpfjxgdeayc}; David Llewellyn-Jones {David Llewellyn-Jones Dblpcgxdcj}; Qi Shi {Qi Shi Dblpafxegbdyb}; Madjid Merabti {Madjid Merabti Dblpcjxdiei}
+Pervasive CSCW for smart spaces communities | Christopher Lima {Christopher Lima Dblpdgxcdjg}; Diogo Gomes {Diogo Gomes Dblpdaxcgc}; Rui L. Aguiar {Rui L. Aguiar Dblpfdxccd}
+Towards secure and at-runtime tailorable customer-driven public cloud deployment | Fatih Karatas {Fatih Karatas Dblphaxbaibh}; Mohamed Bourimi {Mohamed Bourimi Dblphexgbhc}; Thomas Barth {Thomas Barth Dblpeixdhf}; Dogan Kesdogan {Dogan Kesdogan Dblpcbxbdce}; Rafael Giménez {Rafael Giménez Dblpjaxjice}; Widura Schwittek {Widura Schwittek Dblpcgxhgdj}; Marc Planagumà {Marc Planagumà Dblpfbxihhj}

@@ -1,0 +1,13 @@
+# MUCS 2015 (12th MUCS), held with PerCom 2015
+# source: dblp (conf/percom) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+RTOB: A TDMA-based MAC protocol to achieve high reliability of one-hop broadcast in VANET | Fei Han {Fei Han Dblpjdxbhfe}; Daisuke Miyamoto {Daisuke Miyamoto Dblpcexcifg}; Yasushi Wakahara {Yasushi Wakahara Dblpaexejjh}
+Modified TDMA-based MAC protocol for vehicular ad hoc networks | Tomotaka Kawakami {Tomotaka Kawakami Dblpbgexgffi}; Koji Kamakura {Koji Kamakura Dblphdxdaea}
+Improving wireless LAN throughput by using concurrent transmissions from multiple access points based on location of mobile hosts | Tatsuya Ito {Tatsuya Ito Dblpcixccdf}; Kodai Murakami {Kodai Murakami Dblpbfgxddje}; Susumu Ishihara {Susumu Ishihara Dblpagxcghd}
+Dynamic resource provisioning through Fog micro datacenter | Mohammad Aazam {Mohammad Aazam Dblpjdxjbfg}; Eui-Nam Huh {Eui-Nam Huh Dblpafxbgjd}
+A vehicle clustering algorithm for information propagation by inter-vehicle communications | Naohiro Washio {Naohiro Washio Dblpbgexggaf}; Satoshi Matsuura {Satoshi Matsuura Dblpfaxdeaa}; Masatoshi Kakiuchi {Masatoshi Kakiuchi Dblpbcxdhjj}; Atsuo Inomata {Atsuo Inomata Dblpbdxfcgg}; Kazutoshi Fujikawa {Kazutoshi Fujikawa Dblpjaxbcfb}
+Heterogeneous access network(s) selection in multi-interface radio devices | Deepak K. Tosh {Deepak K. Tosh Dblpbbixhacb}; Shamik Sengupta {Shamik Sengupta Dblpgcxdiji}
+The Mobile Hub concept: Enabling applications for the Internet of Mobile Things | Luis E. Talavera {Luis E. Talavera Dblpbgexggcb}; Markus Endler {Markus Endler Dblpexmarkusendler}; Igor Vasconcelos {Igor Vasconcelos Dblpbfhxdacb}; Rafael Vasconcelos {Rafael Vasconcelos Dblpbbixahhc}; Márcio Cunha {Márcio Cunha Dblpagxdaba}; Francisco José da Silva e Silva {Francisco José da Silva e Silva Dblpbbxfejd}
+Temporal reasoning on Twitter streams using semantic web technologies | Meng Cui {Meng Cui Dblpdfxehch}; Wei Tai {Wei Tai Dblpibxgdae}; Declan O'Sullivan {Declan O'Sullivan Dblpbgxfai}
+Tool chain for application development with name-centric services | Torsten Teubler {Torsten Teubler Dblpajxiifa}; Horst Hellbrück {Horst Hellbrück Dblpajxdgbb}

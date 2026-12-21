@@ -1,0 +1,11 @@
+# MUCS 2014 (11th MUCS), held with PerCom 2014
+# source: dblp (conf/percom) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Semantics-empowered middleware implementation for home ecosystem gateway | Jasvinder Pal Singh {Jasvinder Pal Singh Dblpbdcxecfg}; Navid Hassanzadeh {Navid Hassanzadeh Dblpbbgxfjjh}; Susan Rea {Susan Rea Dblpefxecia}; Dirk Pesch {Dirk Pesch Dblpcfxbifa}
+Sensor knowledge representation with spatiotemporal annotation: An energy sensor ontology use case | Sounak Dey {Sounak Dey Dblphaxbacfh}; Ranjan Dasgupta {Ranjan Dasgupta Dblpiaxiibb}
+A semantic workflow engine powered by grid reasoning | Sam Coppens {Sam Coppens Dblpebxbaaba}; Ruben Verborgh {Ruben Verborgh Dblpbexjdhh}; Erik Mannens {Erik Mannens Dblpcjxfcad}; Rik Van de Walle {Rik Van de Walle Dblpigxehai}
+Multi-user context inference based on neural networks | Ioannis V. Papaioannou {Ioannis V. Papaioannou Dblpgexefea}; Nikos Kalatzis {Nikos Kalatzis Dblphdxfhfd}; Ioanna Roussaki {Ioanna Roussaki Dblpfjxgccd}; Nicolas Liampotis {Nicolas Liampotis Dblpifxjfd}; Pavlos Kosmides {Pavlos Kosmides Dblpgixbbcgb}; Miltiades E. Anagnostou {Miltiades E. Anagnostou Dblpaaxecja}
+Context-aware heterogeneous network performance analysis: Test-bed development | Zhenhui Yuan {Zhenhui Yuan Dblpacxheff}; John Keeney {John Keeney Dblpagxfahf}; Sven van der Meer {Sven van der Meer Dblpicxdced}; Gabriel Hogan {Gabriel Hogan Dblpbddxdibe}; Gabriel-Miro Muntean {Gabriel-Miro Muntean Dblpibxcfie}
+Trustworthy service discovery for mobile social network in proximity | Chii Chang {Chii Chang Dblpeexfbdi}; Sea Ling {Sea Ling Dblpaexhabg}; Satish Narayana Srirama {Satish Narayana Srirama Dblpajxbfhb}
+Personalizing system behaviour in a pervasive social networking system | Elizabeth Papadopoulou {Elizabeth Papadopoulou Dblpigxdeig}; Nick K. Taylor {Nick K. Taylor Dblpdcxfdac}; M. R. Williams {M. R. Williams Dblpjgxcfcb}; Sarah Gallacher {Sarah Gallacher Dblpjgxbbcje}
