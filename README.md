@@ -1,6 +1,6 @@
 # MUCS Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/MUCS_atlas/**
+**Open the atlas: https://atlas-science.github.io/MUCS_atlas/**
 
 A map of the people of **MUCS, the IEEE International Workshop on Managing Ubiquitous Communications and Services**: a workshop on running the networks and services that are everywhere around us (ubiquitous computing).
 

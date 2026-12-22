@@ -3,8 +3,8 @@ id: mucs
 short: "MUCS"
 name: "IEEE International Workshop on Managing Ubiquitous Communications and Services"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/MUCS_atlas
-site: https://zebozebo702.github.io/MUCS_atlas/
+repo: https://github.com/ATLAS-science/MUCS_atlas
+site: https://atlas-science.github.io/MUCS_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at MUCS, the IEEE International Workshop on Managing Ubiquitous Communications and Services:
   a workshop on running the networks and services that are everywhere around us (ubiquitous computing). It began in 2003 as a meeting of its own in Ireland (Waterford 2003, Dublin 2004, Cork 2006), met with IM in 2007, NOMS in 2008 and ICAC in 2009, and with PerCom every year from 2010 to 2016.
